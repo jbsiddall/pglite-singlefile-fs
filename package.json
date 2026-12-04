@@ -72,7 +72,7 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.5.17",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/ui": "5.1.1",
     "fast-check": "4.10.2",
     "typescript": "7.0.2",
